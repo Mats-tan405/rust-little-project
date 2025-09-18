@@ -1,0 +1,1 @@
+D:\codespace\rust-little-project\rapid_calculation\target\debug\rapid_calculation.exe: D:\codespace\rust-little-project\rapid_calculation\src\lib.rs D:\codespace\rust-little-project\rapid_calculation\src\main.rs
